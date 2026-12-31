@@ -1,5 +1,9 @@
 # Second Brain Memory Recall Brief Skill for Muse AI
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 A second brain memory recall brief skill for Muse AI that designs a shared memory layer so facts stored once can be recalled across AI tools.
 
 This second brain memory recall brief is for creators and builders who use Muse AI and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable second brain memory recall brief workflow instead of improvising each time.
